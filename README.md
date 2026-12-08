@@ -86,7 +86,7 @@ Projection error is defined as projected minus actual final event count. Mean bi
 | `CARS_cox_sample_size_summary.csv` | Approximate Cox Wald-based sample sizes |
 | `CARS_simulation_plots.pdf` | Recruitment, event incidence, power and prediction plots |
 | `CARS_session_info.txt` | R and package versions used for the completed runs |
-| `CARS_enhanced_simulation.rds` | Generated full simulation results object (optional repository upload) |
+
 
 ## Reproducing the simulations
 
